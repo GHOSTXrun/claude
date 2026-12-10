@@ -4,3 +4,12 @@
 
 :focus-visible{outline:2px solid var(--peach2);outline-offset:3px}
 ::selection{background:var(--peach);color:var(--bg)}
+
+.wallet-dialog{width:min(420px,calc(100% - 30px));max-height:85vh;overflow:auto;padding:24px;background:var(--panel);color:var(--ink);border:1px solid var(--peach);box-shadow:5px 5px 0 #000}
+.wallet-dialog::backdrop{background:#000b}
+.wallet-dialog h2{margin:0;font-size:18px}
+.wallet-dialog p{color:var(--muted);font-size:12px}
+.wallet-close{float:right}
+#walletOptions{display:grid;gap:8px}
+.wallet-option{justify-content:flex-start;white-space:normal}
+.wallet-option:disabled{color:var(--muted);cursor:default;opacity:.65;transform:none}
